@@ -3,8 +3,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=F21B37&center=true&vCenter=true&width=600&lines=Building+products%2C+not+just+projects.;Full-stack+engineering+%2F+Backend+systems;It+works+on+localhost+is+not+a+deployment+strategy." alt="Animated introduction" />
 
+<a href="https://akshat-shukla.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=vercel&logoColor=F21B37" alt="Portfolio" /></a>
+<a href="https://github.com/AkshatShukla22"><img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=F21B37" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/akshat-shukla-/"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=F21B37" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/akshatshukla8600/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=for-the-badge&logo=leetcode&logoColor=F21B37" alt="LeetCode" /></a>
 <a href="mailto:akshatshukla8600@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=for-the-badge&logo=gmail&logoColor=F21B37" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Bhopal%2C_India-18181b?style=for-the-badge&logo=googlemaps&logoColor=F21B37" alt="Location" />
 </div>
 
 ## <img src="https://cdn.simpleicons.org/gnubash/F21B37" width="20" alt="" /> About
@@ -19,11 +22,13 @@ B.Tech in Computer Science, Bansal College of Engineering (2025). Currently expl
 
 ## <img src="https://cdn.simpleicons.org/github/F21B37" width="20" alt="" /> GitHub activity
 
-<!-- Replace YOUR_GITHUB_USERNAME in all three URLs. -->
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=101016&color=e5a0ab&line=f21b37&point=ffffff&hide_border=true" alt="Contribution activity graph" />
-<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" alt="Contribution streak" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+<a href="https://github.com/AkshatShukla22"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AkshatShukla22&amp;bg_color=0d1117&amp;color=e5a0ab&amp;line=f21b37&amp;point=ffffff&amp;hide_border=true" alt="GitHub contribution activity graph" /></a>
+<br />
+<img width="49%" src="https://streak-stats.demolab.com/?user=AkshatShukla22&amp;background=0d1117&amp;ring=F21B37&amp;fire=F21B37&amp;currStreakLabel=F21B37&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=E5A0AB&amp;dates=9C8D88&amp;hide_border=true" alt="Contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshatShukla22&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=F21B37&amp;text_color=E5A0AB&amp;hide_border=true" alt="Top languages" />
+
+[View GitHub contributions](https://github.com/AkshatShukla22#contributions) · [View LeetCode activity](https://leetcode.com/u/akshatshukla8600/)
 </div>
 
 ## <img src="https://skillicons.dev/icons?i=vscode" width="20" alt="" /> Tech stack
@@ -38,36 +43,26 @@ B.Tech in Computer Science, Bansal College of Engineering (2025). Currently expl
 
 <table>
 <tr>
-<td width="50%"><img src="assets/project-1.svg" width="100%" alt="SocialPulse — Social CRM / analytics" /></td>
-<td width="50%"><img src="assets/project-2.svg" width="100%" alt="DriveDeal — 15,000+ vehicle marketplace" /></td>
+<td width="50%" valign="top"><sub>PROJECT / 01</sub><br /><strong>SocialPulse</strong><br />Social media CRM, analytics and team workflows.<br /><sub>React · Node.js · MySQL · Meta API</sub></td>
+<td width="50%" valign="top"><sub>PROJECT / 02</sub><br /><strong><a href="https://gaadiwale.in">DriveDeal</a></strong><br />Automotive marketplace with 15,000+ vehicles, comparison and valuation.<br /><sub>React · Express · MySQL</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/project-3.svg" width="100%" alt="AITopedia — AI discovery / learning" /></td>
-<td width="50%"><img src="assets/project-4.svg" width="100%" alt="Narmadapuram Store — Multi-vendor commerce" /></td>
+<td width="50%" valign="top"><sub>PROJECT / 03</sub><br /><strong><a href="https://aitopedia.edutech.org.in">AITopedia</a></strong><br />AI discovery, tool comparison, prompts and learning.<br /><sub>React · Redux · Node.js · MySQL</sub></td>
+<td width="50%" valign="top"><sub>PROJECT / 04</sub><br /><strong>Narmadapuram Store</strong><br />Multi-vendor commerce, inventory, orders and delivery workflows.<br /><sub>React · Node.js · MySQL</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/project-5.svg" width="100%" alt="AniZoro — Streaming platform" /></td>
-<td width="50%"><img src="assets/project-6.svg" width="100%" alt="Medicare — Healthcare appointments" /></td>
+<td width="50%" valign="top"><sub>PROJECT / 05</sub><br /><strong><a href="https://anizoro.in">AniZoro</a></strong><br />Streaming interface, episode navigation and watch history.<br /><sub>React · Node.js · HLS</sub></td>
+<td width="50%" valign="top"><sub>PROJECT / 06</sub><br /><strong>Medicare</strong><br />Doctor appointments, payments and real-time chat.<br /><sub>MERN · Socket.IO</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/project-7.svg" width="100%" alt="Respawn Hub — Gaming discovery" /></td>
-<td width="50%"><img src="assets/project-8.svg" width="100%" alt="Developer Portfolio — Personal engineering showcase" /></td>
+<td width="50%" valign="top"><sub>PROJECT / 07</sub><br /><strong>Respawn Hub</strong><br />Gaming discovery, trailers and catalogue management.<br /><sub>JavaScript · MERN</sub></td>
+<td width="50%" valign="top"><sub>PROJECT / 08</sub><br /><strong><a href="https://akshat-shukla.vercel.app/">Developer Portfolio</a></strong><br />Interactive engineering showcase and career timeline.<br /><sub>React · CSS</sub></td>
 </tr>
 </table>
 
-<details>
-<summary>Project features and technical highlights</summary>
-
-- **SocialPulse:** Account management, Meta API integration, content workflows and analytics.
-- **DriveDeal:** Vehicle search, comparison, valuation, chat and test-drive booking.
-- **AITopedia:** Tool directory, comparison, prompt library, courses and subscriptions.
-- **Narmadapuram Store:** Catalogues, inventory, orders, role-based access and delivery workflows.
-- **AniZoro:** Episode navigation, watch history, watchlists and subtitles.
-- **Medicare:** Clinic scheduling, bookings, payments and doctor chat.
-- **Respawn Hub:** Game catalogue, trailers, news and admin tools.
-- **Developer Portfolio:** Responsive project showcase and career timeline.
-
-</details>
+<div align="center">
+<a href="https://akshat-shukla.vercel.app/"><img src="https://img.shields.io/badge/Explore_my_portfolio-750D11?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
+</div>
 
 <div align="center">
 
