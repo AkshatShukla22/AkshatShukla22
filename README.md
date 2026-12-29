@@ -48,29 +48,39 @@ I build full-stack products with a focus on backend architecture, relational dat
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=js,py,cpp,html,css" height="42" alt="JavaScript, Python, C++, HTML, CSS" />
-<img src="assets/icons/sql.svg" height="42" alt="SQL" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,py,cpp,html,css" height="42" alt="JavaScript, Python, C++, HTML, CSS" />
+  <img src="assets/icons/sql.svg" height="42" alt="SQL" />
+</p>
 
 ### Frontend & Mobile
 
-<img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind" height="42" alt="React, Redux, Vite, Tailwind CSS" />
-<img src="assets/icons/react-native.svg" height="42" alt="React Native" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind" height="42" alt="React, Redux, Vite, Tailwind" />
+  <img src="assets/icons/react-native.svg" height="42" alt="React Native" />
+</p>
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,redis" height="42" alt="Node.js, Express, MySQL, MongoDB, Redis" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,redis" height="42" alt="Node.js, Express, MySQL, MongoDB, Redis" />
+</p>
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux,jest" height="42" alt="Git, GitHub, Postman, VS Code, Linux, Jest" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux,jest" height="42" alt="Git, GitHub, Postman, VS Code, Linux, Jest" />
+</p>
 
 ### Deployment & Integrations
 
-<img src="https://skillicons.dev/icons?i=vercel" height="42" alt="Vercel" />
-<img src="assets/icons/meta.svg" height="42" alt="Meta" />
-<img src="assets/icons/razorpay.svg" height="42" alt="Razorpay" />
-<img src="assets/icons/cloudinary.svg" height="42" alt="Cloudinary" />
-<img src="assets/icons/cpanel.svg" height="42" alt="cPanel" />
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel" height="42" alt="Vercel" />
+  <img src="assets/icons/meta.svg" height="42" alt="Meta" />
+  <img src="assets/icons/razorpay.svg" height="42" alt="Razorpay" />
+  <img src="assets/icons/cloudinary.svg" height="42" alt="Cloudinary" />
+  <img src="assets/icons/cpanel.svg" height="42" alt="cPanel" />
+</p>
 ---
 
 ## Featured Projects
