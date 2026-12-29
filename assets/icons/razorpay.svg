@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="48" height="48" viewBox="0 0 48 48">
+  <title>razorpay</title>
+  <rect x="1" y="1" width="46" height="46" rx="9" fill="#222630"/>
+  
+      <path d="M20 10h20L24 38H14l8-15h9l4-7H17z"
+        fill="#528FF0"/>
+      <path d="M12 23h9l-9 16H4z" fill="#36BFFA"/>
+</svg>

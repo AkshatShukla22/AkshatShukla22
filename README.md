@@ -49,14 +49,12 @@ I build full-stack products with a focus on backend architecture, relational dat
 ### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=js,py,cpp,html,css" height="42" alt="JavaScript, Python, C++, HTML, CSS" />
-
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" height="42" alt="SQL" />
+<img src="assets/icons/sql.svg" height="42" alt="SQL" />
 
 ### Frontend & Mobile
 
 <img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind" height="42" alt="React, Redux, Vite, Tailwind CSS" />
-
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="42" alt="React Native" />
+<img src="assets/icons/react-native.svg" height="42" alt="React Native" />
 
 ### Backend & Databases
 
@@ -69,10 +67,10 @@ I build full-stack products with a focus on backend architecture, relational dat
 ### Deployment & Integrations
 
 <img src="https://skillicons.dev/icons?i=vercel" height="42" alt="Vercel" />
-<img src="https://img.shields.io/badge/Meta-0866FF?style=flat-square&logo=meta&logoColor=white" height="42" alt="Meta API" />
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" height="42" alt="Razorpay" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" height="42" alt="Cloudinary" />
-<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white" height="42" alt="cPanel" />
+<img src="assets/icons/meta.svg" height="42" alt="Meta" />
+<img src="assets/icons/razorpay.svg" height="42" alt="Razorpay" />
+<img src="assets/icons/cloudinary.svg" height="42" alt="Cloudinary" />
+<img src="assets/icons/cpanel.svg" height="42" alt="cPanel" />
 ---
 
 ## Featured Projects
